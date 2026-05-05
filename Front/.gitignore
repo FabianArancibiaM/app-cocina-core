@@ -14,3 +14,4 @@ coverage
 *.zip
 *.tar.gz
 *.expo
+node_modules
