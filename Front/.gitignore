@@ -15,3 +15,4 @@ coverage
 *.tar.gz
 *.expo
 node_modules
+package-lock.json
