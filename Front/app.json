@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "platillo",
+    "slug": "platillo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F6F2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.platillo.app",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F7F6F2"
+      },
+      "package": "com.platillo.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Platillo necesita acceso a tus fotos para subir imágenes de platos."
+        }
+      ]
+    ],
+    "scheme": "platillo",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
